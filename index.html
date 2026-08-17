@@ -3,16 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
 
     <title>Business Blog Card | devChallenges.io</title>
 
     <!--You are welcome to delete these styles or modify them in your own stylesheet -->
     <style>
-      body {
-      }
-
       .author-info {
         font-size: 14px;
         text-align: center;
@@ -26,7 +23,7 @@
       }
     </style>
   </head>
-  <body class="bg-sky-500">
+  <body class="flex justify-center justify-items-center bg-gray-100">
     <!-- Perfect solution for small business
   
     Small businesses need to generate leads to grow. You can use tools like Ringy.
@@ -36,11 +33,26 @@
     Customer Manger, Solution Oy
    -->
 
-    <div class="container w-3/4 bg-blue-400 border-2">
-      <div class="img flex flex-col m-auto bg-blue-400">
-        12
-        <!-- <img class="relative" src="./resources/hero-image.jpg" alt="" />
-        <img class="absolute bottom-0" src="./resources/white-overlay.svg" alt="" /> -->
+    <div class="container w-full sm:w-[40%] md:w-[30%] mt-20 rounded-lg m-auto bg-white">
+      <div class="img flex flex-col m-auto rouned-lg relative">
+        <img class="z-0 rounded-lg" src="./resources/hero-image.jpg" alt="" />
+        <img class="absolute w-[100%] bottom-0 left-0 z-10" src="./resources/white-overlay.svg" alt="" />
+      </div>
+      <div class="flex flex-col px-6">
+        <div class="text text-xl lg:text-2xl font-semibold my-6">
+          <p>Perfect solution for small</p>
+          <p>business</p>
+        </div>
+        <div class="text-sm text-gray-700">
+          <p class="">Small businesses need to generate leads to grow. You can use tools like Ringy.</p>
+        </div>
+        <div class="my-6 flex flex-row">
+          <img class="w-10 h-10 rounded-full" src="./resources/avatar-image-business-card.png" alt="" />
+          <div class="flex flex-col px-7">
+            <p class="font-bold text-sm">Amy Burgess</p>
+            <p class="text-sm text-gray-500">Customer Manger, Solution Oy</p>
+          </div>
+        </div>
       </div>
       <div class="author-info">Coded by <a href="#">Andy Huynh</a> | Challenge by <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.</div>
     </div>
